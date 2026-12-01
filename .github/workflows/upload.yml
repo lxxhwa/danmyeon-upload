@@ -17,9 +17,9 @@ on:
     inputs:
       platforms:
         description: "올릴 곳 (쉼표로 구분)"
-        # 11/27 메타가 '자동화된 계정 활동'으로 비즈니스 기능을 제한해서 인스타·스레드 자동 업로드는 멈췄어요. 유튜브만 올려요.
-        # 다시 켜려면 여기와 아래 PLATFORMS 두 곳을 "youtube,instagram,threads" 로 바꾸면 돼요.
-        default: "youtube"
+        # 11/27 메타 제한으로 인스타·스레드 자동 업로드를 멈췄다가, 12/1 사용자 요청으로 인스타만 다시 켰어요. 스레드는 아직 꺼 둬요.
+        # 스레드까지 켜려면 여기와 아래 PLATFORMS·재생목록 조건 세 곳을 "youtube,instagram,threads" 로 바꾸면 돼요.
+        default: "youtube,instagram"
       yt_privacy:
         description: "유튜브 공개 범위 (public / unlisted / private)"
         default: "public"
@@ -67,7 +67,7 @@ jobs:
       - name: 다음 편 올리기
         if: steps.gate.outputs.skip != '1'
         env:
-          PLATFORMS: ${{ inputs.platforms || 'youtube' }}
+          PLATFORMS: ${{ inputs.platforms || 'youtube,instagram' }}
           YT_PRIVACY: ${{ inputs.yt_privacy || 'public' }}
           YT_PUBLISH_AT: ${{ inputs.yt_publish_at }}
           YT_PUBLISH_DELAY_MIN: "10"
@@ -83,7 +83,7 @@ jobs:
         run: python upload.py
       - name: 재생목록에 넣기
         # 방금 올린 편을 playlists.json 에 맞는 재생목록(전체 포함)에 넣어요. 실패해도 업로드는 그대로예요.
-        if: always() && !inputs.test && steps.gate.outputs.skip != '1' && contains(inputs.platforms || 'youtube', 'youtube')
+        if: always() && !inputs.test && steps.gate.outputs.skip != '1' && contains(inputs.platforms || 'youtube,instagram', 'youtube')
         continue-on-error: true
         env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
