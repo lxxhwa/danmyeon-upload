@@ -1,10 +1,12 @@
 name: 업로드 (만약도감)
 
-# 만약도감 채널용이에요. 매일 18:00 KST에 queue_manyak/ 에서 안 올린 편 하나를 유튜브에 올려요.
+# 만약도감 채널용이에요. 매일 저녁(18~21시 KST)에 queue_manyak/ 에서 안 올린 편 하나를 유튜브에 올려요.
 # 바로 공개하면 쇼츠 피드에 안 뜬 적이 있어서, 비공개로 올리고 10분 뒤 공개되게 예약해요.
+# 깃허브 예약이 8~10시간씩 늦게 도는 날이 많아서, 매시 22분·52분에 깨우고 저녁이 아니거나 12시간 안에 올렸으면 넘어가요.
 on:
   schedule:
-    - cron: "0 9 * * *"
+    - cron: "22 * * * *"
+    - cron: "52 * * * *"
   workflow_dispatch:
     inputs:
       platforms:
@@ -45,9 +47,11 @@ jobs:
           elif [ "$ago" -lt 12 ]; then echo "${ago}시간 전에 이미 올렸어요"; echo skip=1 >> "$GITHUB_OUTPUT"
           else echo "올릴게요"; fi
       - uses: actions/setup-python@v5
+        if: steps.gate.outputs.skip != '1'
         with:
           python-version: "3.12"
       - run: pip install requests
+        if: steps.gate.outputs.skip != '1'
       - name: 다음 편 올리기
         if: steps.gate.outputs.skip != '1'
         env:
