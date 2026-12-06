@@ -1,0 +1,31 @@
+1
+00:00:00,400 --> 00:00:05,082
+This November in Daejeon, a school opened where human-like robots attend class.
+
+2
+00:00:05,082 --> 00:00:08,445
+So what exactly do robots learn at school?
+
+3
+00:00:08,445 --> 00:00:12,855
+Here, 12 humanoid robots repeat the same tasks every day.
+
+4
+00:00:12,855 --> 00:00:18,082
+Very ordinary tasks, like picking up a cup, moving a box and opening a door.
+
+5
+00:00:18,082 --> 00:00:22,627
+Easy for people, but each one is hard homework for a robot.
+
+6
+00:00:22,627 --> 00:00:27,673
+Every time a robot moves, its hand force, angle and what it sees are all recorded.
+
+7
+00:00:27,673 --> 00:00:31,945
+As these records pile up, AI studies them and learns how to work by itself.
+
+8
+00:00:31,945 --> 00:00:36,718
+So this place is really a data factory that makes textbooks for robots.
