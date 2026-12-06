@@ -10,7 +10,7 @@
       "key": "korea",
       "title": "매일 지나치던 그곳, 반 갈라 보면? 🇰🇷",
       "description": "공항, 롯데타워, 석촌호수, 잠수교, 청계천까지. 우리가 매일 보는 곳을 반 갈라 봤어요.",
-      "items": ["001_airport_baggage", "002_lotte_elevator", "003_yeouido_origin", "004_jamsil_origin", "005_ddp_wall", "030_jamsugyo", "031_cheonggyecheon", "032_sinwol_tunnel", "033_incheon_bridge", "034_saemangeum", "035_national_assembly", "036_toilet"]
+      "items": ["001_airport_baggage", "002_lotte_elevator", "003_yeouido_origin", "004_jamsil_origin", "005_ddp_wall", "030_jamsugyo", "031_cheonggyecheon", "032_sinwol_tunnel", "033_incheon_bridge", "034_saemangeum", "035_national_assembly", "036_toilet", "031c_sinkhole"]
     },
     {
       "key": "mega",
