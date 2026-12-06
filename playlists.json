@@ -34,7 +34,7 @@
       "key": "tech",
       "title": "알고 나면 신기한 기술의 속사정 ⚙️",
       "description": "블랙박스, 종자 금고, 우주정거장 물, 공항 수하물. 매일 쓰는데 몰랐던 기술의 속을 열어 봐요.",
-      "items": ["001_airport_baggage", "011_seedvault", "013_blackbox", "015_undersea_cable", "017_iss_water", "036_toilet", "031b_ai_glasses", "031d_robot_school", "031e_nand_chip", "031f_starship"]
+      "items": ["001_airport_baggage", "011_seedvault", "013_blackbox", "015_undersea_cable", "017_iss_water", "036_toilet", "031b_ai_glasses", "031d_robot_school", "031e_nand_chip", "031f_starship", "031g_ev_fire"]
     }
   ],
   "queue_manyak": [
