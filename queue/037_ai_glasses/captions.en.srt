@@ -1,0 +1,31 @@
+1
+00:00:00,400 --> 00:00:06,127
+At a university exam this year, a proctor told a student to take off their glasses.
+
+2
+00:00:06,127 --> 00:00:09,718
+They looked like plain black-framed glasses. So what was the problem?
+
+3
+00:00:09,718 --> 00:00:14,764
+They weighed only about 50 grams and looked almost the same as normal glasses.
+
+4
+00:00:14,764 --> 00:00:19,400
+But if you cut open the arm, it's packed with tiny parts.
+
+5
+00:00:19,400 --> 00:00:24,036
+A camera in the corner of the frame, and a mic, speaker and battery inside the arm.
+
+6
+00:00:24,036 --> 00:00:28,945
+Look at a question, the camera takes a picture, and AI can whisper the answer in your ear.
+
+7
+00:00:28,945 --> 00:00:33,491
+So at this year's college entrance exam, just having AI glasses counts as cheating.
+
+8
+00:00:33,491 --> 00:00:37,082
+One pair of glasses changed the rules of the exam room.
