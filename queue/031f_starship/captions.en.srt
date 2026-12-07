@@ -1,0 +1,31 @@
+1
+00:00:00,400 --> 00:00:05,400
+A 70-meter rocket launched into space came back and was caught by the arms of a tower.
+
+2
+00:00:05,400 --> 00:00:08,809
+It could just land on the ground, so why catch it in the air?
+
+3
+00:00:08,809 --> 00:00:13,627
+In 2024, SpaceX in the US pulled off this catch for the first time.
+
+4
+00:00:13,627 --> 00:00:17,673
+The launch tower has two giant arms that look like chopsticks.
+
+5
+00:00:17,673 --> 00:00:21,673
+The rocket comes down firing its engines and slips right between the arms.
+
+6
+00:00:21,673 --> 00:00:26,036
+Landing legs add weight, so the rocket would have to carry less cargo.
+
+7
+00:00:26,036 --> 00:00:30,991
+But if the tower catches it, it flies light without legs and can launch again right away.
+
+8
+00:00:30,991 --> 00:00:34,173
+The dream is to reuse rockets every day, just like airplanes.

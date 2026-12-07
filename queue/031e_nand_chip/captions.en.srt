@@ -1,0 +1,31 @@
+1
+00:00:00,400 --> 00:00:04,900
+Would you believe a memory chip the size of a fingernail holds a 500-story building?
+
+2
+00:00:04,900 --> 00:00:09,218
+So where in this tiny chip do tens of thousands of phone photos get stored?
+
+3
+00:00:09,218 --> 00:00:14,264
+Cut the chip open, and very thin layers are stacked up like an apartment building.
+
+4
+00:00:14,264 --> 00:00:18,400
+Each layer is packed with tiny rooms that hold data.
+
+5
+00:00:18,400 --> 00:00:21,627
+In the past, chips spread out wide to add more rooms.
+
+6
+00:00:21,627 --> 00:00:26,445
+But when they ran out of land, they started building up, like a city.
+
+7
+00:00:26,445 --> 00:00:31,445
+Now chips with close to 500 layers are appearing in the world.
+
+8
+00:00:31,445 --> 00:00:35,945
+So a hidden skyscraper city is sitting inside the phone in your hand.
