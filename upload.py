@@ -19,7 +19,7 @@ QUEUE = ROOT / os.environ.get("QUEUE_DIR", "queue")
 STATE = ROOT / os.environ.get("STATE_FILE", "posted.json")
 PLATFORMS = ["youtube", "instagram", "threads"]
 # 대기 중인 편이 이만큼 이상이면 매일, 아니면 월·수·금에만 올린다.
-DAILY_FROM = int(os.environ.get("DAILY_FROM", "7"))
+DAILY_FROM = int(os.environ.get("DAILY_FROM", "0"))
 AI_NOTE = "\n\n🤖 AI로 만든 영상이에요."
 # 유튜브에 올린 뒤 채널 이름으로 다는 첫 댓글. upload_copy.md 에 '## 유튜브 댓글' 칸이 있으면 그걸 써요.
 # 고정은 API로 안 돼서 앱이나 스튜디오에서 직접 눌러야 해요.
