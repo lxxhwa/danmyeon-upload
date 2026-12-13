@@ -1,0 +1,31 @@
+1
+00:00:00,400 --> 00:00:04,127
+Inside a research lab in Daejeon, there's a place hotter than the center of the Sun.
+
+2
+00:00:04,127 --> 00:00:07,536
+So what could possibly hold something that hot?
+
+3
+00:00:07,536 --> 00:00:11,718
+This is KSTAR, a donut-shaped machine called an "artificial sun."
+
+4
+00:00:11,718 --> 00:00:16,900
+In 2024, it set a world record by holding a 100-million-degree fireball for 48 seconds.
+
+5
+00:00:16,900 --> 00:00:21,627
+The Sun's core is about 15 million degrees, so that's several times hotter.
+
+6
+00:00:21,627 --> 00:00:25,173
+No container in the world can hold something this hot.
+
+7
+00:00:25,173 --> 00:00:29,536
+So powerful magnets float the fireball in midair, keeping it off the walls.
+
+8
+00:00:29,536 --> 00:00:34,082
+If we can hold this fire longer, we could one day make electricity from seawater.
