@@ -10,13 +10,13 @@
       "key": "korea",
       "title": "매일 지나치던 그곳, 반 갈라 보면? 🇰🇷",
       "description": "공항, 롯데타워, 석촌호수, 잠수교, 청계천까지. 우리가 매일 보는 곳을 반 갈라 봤어요.",
-      "items": ["001_airport_baggage", "002_lotte_elevator", "003_yeouido_origin", "004_jamsil_origin", "005_ddp_wall", "030_jamsugyo", "031_cheonggyecheon", "032_sinwol_tunnel", "033_incheon_bridge", "034_saemangeum", "035_national_assembly", "036_toilet", "031c_sinkhole"]
+      "items": ["001_airport_baggage", "002_lotte_elevator", "003_yeouido_origin", "004_jamsil_origin", "005_ddp_wall", "030_jamsugyo", "031_cheonggyecheon", "032_sinwol_tunnel", "033_incheon_bridge", "034_saemangeum", "035_national_assembly", "036_toilet", "031c_sinkhole", "031k_gtx_deep"]
     },
     {
       "key": "mega",
       "title": "말도 안 되게 거대한 건축물 속 🏗️",
       "description": "롯데타워, 부르즈 할리파, 피라미드, 파나마 운하. 인류가 만든 초거대 구조물의 속을 들여다봐요.",
-      "items": ["002_lotte_elevator", "006_tokyo_temple", "012_burj_sand", "014_pyramid_void", "018_palm_jumeirah", "020_seikan_tunnel", "023_panama_canal", "024_hoover_dam", "026_pisa_tower", "033_incheon_bridge", "034_saemangeum", "031h_huajiang_bridge"]
+      "items": ["002_lotte_elevator", "006_tokyo_temple", "012_burj_sand", "014_pyramid_void", "018_palm_jumeirah", "020_seikan_tunnel", "023_panama_canal", "024_hoover_dam", "026_pisa_tower", "033_incheon_bridge", "034_saemangeum", "031h_huajiang_bridge", "031j_grand_ring"]
     },
     {
       "key": "deep",
