@@ -1,0 +1,32 @@
+1
+00:00:00,400 --> 00:00:04,582
+Japan is building a new train that will run at 500 kilometers per hour.
+
+2
+00:00:04,582 --> 00:00:08,627
+But most of its route is tunnels. Why go through the mountains?
+
+3
+00:00:08,627 --> 00:00:12,355
+It could run above ground with a nice view out the window.
+
+4
+00:00:12,355 --> 00:00:16,945
+Instead of wheels, this train floats just above the track using magnets.
+
+5
+00:00:16,945 --> 00:00:21,036
+It's so fast that even a slight curve would push passengers and get dangerous.
+
+6
+00:00:21,036 --> 00:00:25,855
+So instead of going around mountains, it cuts straight through them.
+
+7
+00:00:25,855 --> 00:00:30,400
+In cities it runs deep underground too, avoiding buildings and noise.
+
+8
+00:00:30,400 --> 00:00:34,036
+Once finished, Tokyo to Nagoya will take just 40 minutes.
+

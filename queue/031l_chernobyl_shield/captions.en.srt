@@ -1,0 +1,32 @@
+1
+00:00:00,400 --> 00:00:05,400
+A giant silver roof, 108 meters tall, covers the Chernobyl nuclear plant.
+
+2
+00:00:05,400 --> 00:00:09,673
+It weighs 36,000 tons. So what is it hiding?
+
+3
+00:00:09,673 --> 00:00:14,127
+In 1986, a reactor here exploded and spread radiation.
+
+4
+00:00:14,127 --> 00:00:18,764
+It was quickly covered with concrete, but that shell cracked and aged.
+
+5
+00:00:18,764 --> 00:00:23,127
+So a new arch was built next to it, then slid over on rails.
+
+6
+00:00:23,127 --> 00:00:27,764
+It's the largest building ever moved, designed to last 100 years.
+
+7
+00:00:27,764 --> 00:00:32,082
+But in 2025, a drone hit this roof and tore a hole in it.
+
+8
+00:00:32,082 --> 00:00:36,127
+Workers are still repairing this shield to keep the radiation locked inside.
+
