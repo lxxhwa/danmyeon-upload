@@ -1,0 +1,32 @@
+1
+00:00:00,400 --> 00:00:05,036
+London's 96-meter clock tower, Big Ben, keeps time with a very unexpected object.
+
+2
+00:00:05,036 --> 00:00:07,900
+Is it an advanced computer? Or a satellite signal?
+
+3
+00:00:07,900 --> 00:00:12,582
+Cut the tower open, and you'll see a huge clock mechanism with a long pendulum below.
+
+4
+00:00:12,582 --> 00:00:16,764
+The pendulum swings once every two seconds, moving the clock hands.
+
+5
+00:00:16,764 --> 00:00:20,673
+But halfway down that pendulum, there's a small tray.
+
+6
+00:00:20,673 --> 00:00:24,718
+And sitting on it are old one-penny coins.
+
+7
+00:00:24,718 --> 00:00:28,945
+Adding one more coin makes the clock run 0.4 seconds faster per day.
+
+8
+00:00:28,945 --> 00:00:33,900
+This clock tower, over 160 years old, still keeps time with a single penny.
+

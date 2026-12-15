@@ -1,0 +1,32 @@
+1
+00:00:00,400 --> 00:00:04,900
+Machu Picchu, a city on a South American mountain top, was built from stone without any mortar.
+
+2
+00:00:04,900 --> 00:00:09,582
+With heavy rain and frequent earthquakes, how has it lasted 600 years?
+
+3
+00:00:09,582 --> 00:00:12,764
+Yet most of its stone walls are still standing.
+
+4
+00:00:12,764 --> 00:00:17,082
+The answer isn't in the walls you see, but in the ground beneath them.
+
+5
+00:00:17,082 --> 00:00:20,764
+Cut it open, and what's underground is more complex than the city above.
+
+6
+00:00:20,764 --> 00:00:25,036
+One expert believes 60% of the construction went underground.
+
+7
+00:00:25,036 --> 00:00:29,900
+Under deep stone foundations, layers of gravel let rainwater drain away fast.
+
+8
+00:00:29,900 --> 00:00:34,491
+With no water pooling, the ground didn't collapse, and the city survived.
+
