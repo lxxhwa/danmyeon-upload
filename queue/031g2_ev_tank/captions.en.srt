@@ -1,0 +1,31 @@
+1
+00:00:00,400 --> 00:00:05,400
+In the summer of 2024, an electric car caught fire in an apartment parking garage in Incheon.
+
+2
+00:00:05,400 --> 00:00:09,400
+The fire burned for more than 8 hours. Why was it so hard to put out?
+
+3
+00:00:09,400 --> 00:00:13,309
+Cut open the floor of an EV, and you'll find hundreds of small battery cells.
+
+4
+00:00:13,309 --> 00:00:17,855
+When one cell fails and heats up, the cells next to it start heating up one after another.
+
+5
+00:00:17,855 --> 00:00:22,536
+This is called thermal runaway: the battery gives off heat and gas on its own.
+
+6
+00:00:22,536 --> 00:00:26,400
+On top of that, the battery sits inside the steel floor plate, so water barely reaches it.
+
+7
+00:00:26,400 --> 00:00:30,991
+Even after the outer flames go out, the fire comes back from inside, so cars are sometimes dunked in water.
+
+8
+00:00:30,991 --> 00:00:34,491
+That's why more parking garages now have EV fire safety equipment.
