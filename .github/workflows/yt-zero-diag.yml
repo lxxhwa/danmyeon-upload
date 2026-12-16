@@ -1,0 +1,21 @@
+name: 유튜브 조회 0 원인 보기
+
+# 최근 쇼츠 상태·유입·유지율을 읽기만 해요. 아무것도 바꾸지 않아요.
+on:
+  push:
+    branches: [claude/project-thread-ixat18]
+    paths: [.github/workflows/yt-zero-diag.yml, yt_zero_diag.py]
+  workflow_dispatch:
+
+jobs:
+  diag:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q requests
+      - env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python3 yt_zero_diag.py
+      - run: python3 yt_page_diag.py "O3hTCWwnJfA,38sgPji0Ilw,jWjbmK0TgGE,65237pulvpw"
