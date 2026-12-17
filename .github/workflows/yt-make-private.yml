@@ -1,0 +1,18 @@
+name: 유튜브 영상 비공개로 바꾸기
+
+on:
+  push:
+    branches: [claude/project-thread-ixat18]
+    paths: [.github/workflows/yt-make-private.yml]
+
+jobs:
+  private:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q requests
+      - env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python3 yt_make_private.py O3hTCWwnJfA
