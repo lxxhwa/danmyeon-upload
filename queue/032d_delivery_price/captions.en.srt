@@ -1,0 +1,32 @@
+1
+00:00:00,400 --> 00:00:04,991
+Same shop, same burger, but more places now charge more on delivery apps than in store.
+
+2
+00:00:04,991 --> 00:00:08,127
+You already paid a delivery fee, so why is the food price higher too?
+
+3
+00:00:08,127 --> 00:00:12,673
+Is it the cost of packaging? Or are delivery portions bigger?
+
+4
+00:00:12,673 --> 00:00:16,491
+The real reason is the fee the shop pays to the delivery app.
+
+5
+00:00:16,491 --> 00:00:20,355
+For each order, the shop gives part of the food price to the app and shares the delivery cost.
+
+6
+00:00:20,355 --> 00:00:25,855
+Since 2025, that cut has been split into 2 to 7.8% by sales, but the burden remains.
+
+7
+00:00:25,855 --> 00:00:30,355
+So some shops started charging more only for delivery menus, a dual pricing system.
+
+8
+00:00:30,355 --> 00:00:34,627
+The delivery price had the app's fee packed in along with the food.
+
