@@ -1,0 +1,22 @@
+name: 채널 숫자 읽기
+
+# 유튜브 구독자·전체 조회, 편별 조회, 인스타 팔로워를 읽기만 해요. 아무것도 올리거나 바꾸지 않아요.
+on:
+  push:
+    branches: [claude/project-thread-xj53fs]
+    paths: [.github/workflows/channel-numbers.yml, tools/channel_numbers.py]
+  workflow_dispatch:
+
+jobs:
+  numbers:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q requests
+      - env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+        run: python3 tools/channel_numbers.py
