@@ -1,0 +1,32 @@
+1
+00:00:00,400 --> 00:00:04,445
+A movie ticket costs 15,000 won, and a popcorn set costs almost as much.
+
+2
+00:00:04,445 --> 00:00:08,991
+But popcorn ingredients cost only a few hundred won. Why sell it so high?
+
+3
+00:00:08,991 --> 00:00:13,264
+Is the corn imported and expensive? Or are the machines costly?
+
+4
+00:00:13,264 --> 00:00:18,173
+The real reason is that half the ticket price doesn't go to the theater.
+
+5
+00:00:18,173 --> 00:00:22,400
+After taxes, ticket money is usually split in half between the studio and the theater.
+
+6
+00:00:22,400 --> 00:00:27,855
+One survey found 5,000-won popcorn used only 613 won of ingredients, one eighth of the price.
+
+7
+00:00:27,855 --> 00:00:32,491
+So snack bar sales aren't shared with the studio. The theater keeps it all.
+
+8
+00:00:32,491 --> 00:00:36,036
+What theaters really sell isn't movies. It's popcorn.
+
